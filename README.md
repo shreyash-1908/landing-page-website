@@ -19,6 +19,9 @@ features showcase, testimonials carousel, and a contact form.
 
 ## 📂 Project Structure
 index.html # Main webpage
+
 style.css # Styles (light + dark mode)
+
 script.js # JavaScript functionality
+
 
