@@ -1,0 +1,215 @@
+/* Global */
+body {
+  font-family: "Inter", sans-serif;
+  scroll-behavior: smooth;
+}
+html { transition: background 0.3s, color 0.3s; }
+
+/* Header dark backdrop */
+.dark header { background-color: rgba(17, 24, 39, 0.7); }
+
+/* Links */
+.nav-link {
+  color: #4b5563;               /* gray-600 */
+  transition: color .2s ease;
+}
+.nav-link:hover { color: #4f46e5; } /* indigo-600 */
+
+/* Mobile links */
+.mobile-link { color: #4b5563; }
+.mobile-btn {
+  background: #4f46e5;
+  color: #fff;
+  padding: .5rem 1rem;
+  border-radius: .75rem;
+  text-align: center;
+}
+
+/* Reusable Section text */
+.section-title {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #1f2937; /* gray-800 */
+}
+.section-subtitle {
+  color: #6b7280; /* gray-500/600 */
+  margin-top: .5rem;
+}
+
+/* Hero */
+.hero-section {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  position: relative;
+}
+.shapes {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.shapes::before,
+.shapes::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.12);
+  animation: float 6s infinite ease-in-out;
+}
+.shapes::before {
+  width: 200px; height: 200px; top: 10%; left: 20%;
+}
+.shapes::after  {
+  width: 150px; height: 150px; bottom: 15%; right: 25%;
+}
+
+/* Animations */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-20px); }
+}
+.animate-fade-in { opacity: 0; transform: translateY(20px); animation: fadeInUp 1s forwards; }
+@keyframes fadeInUp { to { opacity: 1; transform: translateY(0); } }
+
+/* Buttons */
+.btn-primary {
+  background: #4f46e5;
+  color: white;
+  padding: 0.6rem 1.25rem;
+  border-radius: 9999px;
+  transition: .25s;
+}
+.btn-primary:hover { background: #4338ca; }
+
+.btn-white {
+  background: #fff;
+  color: #4f46e5;
+  font-weight: 700;
+  padding: 0.75rem 1.5rem;
+  border-radius: 9999px;
+  transition: .25s;
+}
+.btn-white:hover { transform: scale(1.05); }
+
+/* Feature cards */
+.feature-card {
+  background: #f9fafb;
+  padding: 2rem;
+  border-radius: 1rem;
+  transition: transform .3s, box-shadow .3s;
+}
+.feature-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+.feature-icon { font-size: 2rem; margin-bottom: 1rem; }
+
+/* Testimonials */
+.testimonial-card {
+  display: none;
+  background: #fff;
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+.testimonial-card.active { display: block; }
+.carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #4f46e5;
+  color: #fff;
+  border-radius: 9999px;
+  padding: .5rem 1rem;
+  cursor: pointer;
+}
+.prev { left: -2rem; }
+.next { right: -2rem; }
+
+/* Forms */
+.form-input {
+  width: 100%;
+  padding: .75rem;
+  margin-bottom: 1rem;
+  border-radius: .5rem;
+  border: 1px solid #d1d5db;
+  outline: none;
+}
+.form-input:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 2px rgba(79,70,229,0.3);
+}
+
+/* Capsule Toggle (inline, not fixed) */
+.theme-toggle {
+  width: 56px;
+  height: 28px;
+  border-radius: 9999px;
+  background: #e5e7eb;       /* light */
+  border: 2px solid #9ca3af;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  padding: 2px;
+  transition: background .3s, border-color .3s;
+}
+.toggle-circle {
+  width: 22px;
+  height: 22px;
+  border-radius: 9999px;
+  background: #ffffff;
+  color: #111827;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  transition: transform .3s ease, background .3s, color .3s;
+}
+
+/* 🌙 Dark Mode Base */
+.dark { background-color: #111827; color: #e5e7eb; }
+
+/* Dark nav links */
+.dark .nav-link { color: #cbd5e1; }            /* slate-300 */
+.dark .nav-link:hover { color: #a5b4fc; }      /* indigo-200 */
+
+/* Section backgrounds override for dark */
+.dark #features,
+.dark #testimonials,
+.dark #contact,
+.dark #about { background: #111827; }
+
+/* Cards & form containers in dark */
+.dark .feature-card,
+.dark .testimonial-card,
+.dark #contact form { background: #1f2937; color: #e5e7eb; }
+
+/* Dark headings (with soft glow) */
+.dark .section-title {
+  color: #f9fafb !important;
+  text-shadow: 0 0 8px rgba(99,102,241,0.7), 0 0 14px rgba(99,102,241,0.45);
+}
+.dark .section-subtitle { color: #d1d5db !important; }
+
+/* Footer in dark */
+.dark footer { background: #0f172a; color: #9ca3af; }
+
+/* Buttons in dark */
+.dark .btn-primary { background: #6366f1; }
+.dark .btn-primary:hover { background: #4f46e5; }
+.dark .btn-white { background: #f9fafb; color: #111827; }
+.dark .btn-white:hover { background: #e5e7eb; }
+
+/* Inputs in dark */
+.dark .form-input {
+  background: #1f2937;
+  border: 1px solid #374151;
+  color: #e5e7eb;
+}
+.dark .form-input::placeholder { color: #9ca3af; }
+.dark .form-input:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 2px rgba(99,102,241,0.4);
+}
+
+/* Capsule when dark */
+.dark .theme-toggle { background: #4f46e5; border-color: #4338ca; }
+.dark .toggle-circle { transform: translateX(28px); background: #111827; color: #f9fafb; }

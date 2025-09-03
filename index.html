@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Stellar Designs - We Create Digital Magic</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- Header -->
+  <header class="bg-white/80 backdrop-blur-md shadow-sm fixed w-full z-50">
+    <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+      <!-- Logo -->
+      <a href="#" class="text-2xl font-bold text-indigo-600 dark:text-indigo-400">
+        Stellar Designs
+      </a>
+
+      <!-- Desktop Navigation -->
+      <div class="hidden md:flex space-x-6 items-center">
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#testimonials" class="nav-link">Testimonials</a>
+        <a href="#contact" class="btn-primary">Contact Us</a>
+
+        <!-- Capsule Dark/Light Toggle -->
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
+          <span class="toggle-circle">🌙</span>
+        </button>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobile-menu-button" class="md:hidden flex items-center" aria-label="Toggle menu">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M4 6h16M4 12h16m-4 6h10"></path>
+        </svg>
+      </button>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="md:hidden hidden px-6 pb-4 space-y-2">
+      <a href="#features" class="mobile-link block">Features</a>
+      <a href="#about" class="mobile-link block">About</a>
+      <a href="#testimonials" class="mobile-link block">Testimonials</a>
+      <a href="#contact" class="mobile-btn block">Contact Us</a>
+      <button id="theme-toggle-mobile" class="w-full mt-2 py-2 rounded-lg bg-gray-100 text-gray-800 dark:bg-gray-700 dark:text-gray-100">
+        🌙 Toggle Dark Mode
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section text-white pt-40 pb-32 text-center relative overflow-hidden">
+      <div class="container mx-auto px-6 relative z-10">
+        <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-6 animate-fade-in">
+          Crafting <span id="typed-text" class="text-yellow-300"></span>
+        </h1>
+        <p class="text-lg md:text-xl text-indigo-200 max-w-3xl mx-auto mb-10 animate-fade-in delay-200">
+          We build beautiful, functional, and user-centric digital experiences that help your business shine.
+        </p>
+        <a href="#contact" class="btn-white">Start a Project</a>
+      </div>
+      <!-- Floating shapes -->
+      <div class="shapes"></div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="py-20 bg-white">
+      <div class="container mx-auto px-6 text-center">
+        <h2 class="section-title">Why Choose Us?</h2>
+        <p class="section-subtitle">
+          Everything you need to launch and grow your digital presence.
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 mt-12">
+          <div class="feature-card">
+            <div class="feature-icon">🎨</div>
+            <h3 class="feature-title">Creative Design</h3>
+            <p>Unique designs that capture your brand and engage users.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">📱</div>
+            <h3 class="feature-title">Fully Responsive</h3>
+            <p>Looks perfect on desktop, tablet, and mobile.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">⚡</div>
+            <h3 class="feature-title">Clean Code</h3>
+            <p>Efficient, scalable, and easy-to-maintain codebase.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About (optional content holder to preserve anchor) -->
+    <section id="about" class="py-20 bg-gray-50">
+      <div class="container mx-auto px-6">
+        <div class="text-center max-w-3xl mx-auto">
+          <h2 class="section-title">About Us</h2>
+          <p class="section-subtitle">A small team crafting big experiences.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Carousel -->
+    <section id="testimonials" class="py-20 bg-indigo-50">
+      <div class="container mx-auto px-6 text-center">
+        <h2 class="section-title">What Our Clients Say</h2>
+        <p class="section-subtitle">Trusted by businesses worldwide.</p>
+
+        <div id="testimonial-carousel" class="relative mt-12 max-w-3xl mx-auto">
+          <div class="testimonial-card active">
+            <p>"Stellar Designs transformed our online presence. Highly recommended!"</p>
+            <h4>- Shreyash Maurya, CEO</h4>
+          </div>
+          <div class="testimonial-card">
+            <p>"Professional, responsive, and on-time delivery. Engagement skyrocketed!"</p>
+            <h4>- Shreyash Maurya</h4>
+          </div>
+          <div class="testimonial-card">
+            <p>"The best web agency we've worked with. They truly understood our vision."</p>
+            <h4>- Shreyash Maurya, Founder</h4>
+          </div>
+
+          <!-- Carousel buttons -->
+          <button class="carousel-btn prev" aria-label="Previous">‹</button>
+          <button class="carousel-btn next" aria-label="Next">›</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-20 bg-white">
+      <div class="container mx-auto px-6 text-center">
+        <h2 class="section-title">Get in Touch</h2>
+        <p class="section-subtitle">Have a project in mind? Let's talk.</p>
+
+        <form class="max-w-2xl mx-auto bg-gray-50 p-8 rounded-2xl shadow-lg mt-8">
+          <input type="text" placeholder="Your Name" class="form-input" />
+          <input type="email" placeholder="Your Email" class="form-input" />
+          <textarea placeholder="Your Message" rows="5" class="form-input"></textarea>
+          <button type="submit" class="btn-primary mt-2">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white py-4 text-center">
+    <p>&copy; 2025 Stellar Designs. All rights reserved.</p>
+  </footer>
+
+  <!-- External JS -->
+  <script src="script.js"></script>
+</body>
+</html>
